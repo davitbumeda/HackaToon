@@ -65,6 +65,10 @@ Este repositório foi desenvolvido como parte de uma atividade acadêmica da fac
 
 ---
 
+## Link do Site
+
+https://hackatoon.up.railway.app/
+
 ## Repositório do Site
 
 https://github.com/daniel-vetterlein/HackaToon
